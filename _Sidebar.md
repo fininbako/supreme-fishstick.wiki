@@ -1,0 +1,1 @@
+https://github.com/fininbako/supreme-fishstick.wiki.git
